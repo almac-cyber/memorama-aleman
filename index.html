@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Lerne mit Rupert · Catsito Games</title>
+  <meta name="description" content="Catsito Games: GrammatikMemory y Tetris de palabras para practicar alemán A2/B1." />
+  <meta name="theme-color" content="#c4b5fd" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Catsito Games" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<body>
+  <div class="page-shell">
+    <header class="app-header">
+      <div class="title-group">
+        <span class="eyebrow">Catsito Games · Deutsch A2 / B1</span>
+        <h1 id="main-mode-title">Lerne mit Rupert</h1>
+        <p id="mode-instruction" class="instruction-lead">Empareja cada expresión en alemán con su pista en español.</p>
+        <p id="level-description" class="subtitle"></p>
+      </div>
+
+      <div class="header-right">
+        <div class="mode-switcher" role="tablist" aria-label="Modos de juego">
+          <button type="button" class="mode-btn is-active" data-mode="memory" role="tab" aria-selected="true">
+            🃏 GrammatikMemory
+          </button>
+          <button type="button" class="mode-btn" data-mode="tetris" role="tab" aria-selected="false">
+            🧱 Tetris de palabras
+          </button>
+        <button id="mode-hangman-btn" type="button" class="mode-btn" data-mode="hangman" role="tab" aria-selected="false" >
+🪢 Ahorcado
+</button>
+</div>
+        <nav class="level-selector" aria-label="Selector de niveles MCER y mazos">
+          <button type="button" class="level-btn is-active" data-level="A1">
+            <span class="level-title">A1</span>
+            <span class="level-sub">Bases</span>
+          </button>
+          <button type="button" class="level-btn" data-level="A2">
+            <span class="level-title">A2</span>
+            <span class="level-sub">Cotidiano</span>
+          </button>
+          <button type="button" class="level-btn" data-level="B1">
+            <span class="level-title">B1</span>
+            <span class="level-sub">Sólido</span>
+          </button>
+          <button type="button" class="level-btn" data-level="B2">
+            <span class="level-title">B2</span>
+            <span class="level-sub">Preciso</span>
+          </button>
+          <button type="button" class="level-btn" data-level="C1">
+            <span class="level-title">C1</span>
+            <span class="level-sub">Maestría</span>
+          </button>
+          <button type="button" class="level-btn level-btn--weak" data-level="weak">
+            <span class="level-title">🎯 Débiles</span>
+            <span id="weak-deck-count" class="level-sub">0p</span>
+          </button>
+          <button type="button" class="level-btn level-btn--custom" data-level="custom">
+            <span id="custom-tab-title" class="level-title">✨ Mis Mazos</span>
+            <span id="custom-deck-count" class="level-sub">0p</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hud-bar" aria-label="Estado y controles de la partida">
+      <div class="hud-stats">
+        <div id="coins-pill" class="stat-pill stat-pill--coins" title="Monedas guardadas en tu dispositivo">
+          <span class="stat-label">🪙</span>
+          <span id="coins-count" class="stat-value">0</span>
+        </div>
+
+        <div id="lives-pill" class="stat-pill stat-pill--lives memory-only">
+          <span class="stat-label">♥ Vidas</span>
+          <span id="lives-count" class="stat-value">12</span>
+        </div>
+
+        <div id="streak-pill" class="stat-pill stat-pill--streak memory-only" title="Racha de aciertos seguidos">
+          <span class="stat-label">🔥 Racha</span>
+          <span id="streak-count" class="stat-value">0</span>
+        </div>
+
+        <div id="timer-pill" class="stat-pill memory-only">
+          <span class="stat-label">⏱</span>
+          <span id="timer-display" class="stat-value">Sin límite</span>
+        </div>
+
+        <div class="stat-pill memory-only">
+          <span class="stat-label">Pares</span>
+          <span id="matches-count" class="stat-value">0 / 6</span>
+        </div>
+
+        <span id="practice-badge" class="practice-badge" hidden>Modo práctica · sin monedas</span>
+      </div>
+
+      <div class="hud-helpers memory-only">
+        <button id="buy-life-btn" type="button" class="btn-helper" disabled>
+          +1 Vida (25 🪙)
+        </button>
+        <button id="peek-btn" type="button" class="btn-helper" disabled>
+          👁️ Vistazo (15 🪙)
+        </button>
+        <button id="hint-btn" type="button" class="btn-helper" disabled>
+          💡 Pista (10 🪙)
+        </button>
+      </div>
+
+      <div class="hud-actions">
+        <button id="audio-speed-btn" type="button" class="btn-pastel-outline btn-compact" aria-label="Cambiar velocidad de audio">
+          🔊 1.0x
+        </button>
+        <button id="auto-audio-btn" type="button" class="btn-pastel-outline btn-compact memory-only" aria-pressed="false">
+          Auto-audio: OFF
+        </button>
+        <button id="voice-settings-btn" type="button" class="btn-pastel-outline btn-compact">
+          🎙️ Voz
+        </button>
+        <button id="review-btn" type="button" class="btn-pastel-outline btn-compact memory-only">
+          📖 Repaso
+        </button>
+        <button id="custom-cards-btn" type="button" class="btn-pastel-outline btn-compact">
+          ➕ Mis Mazos
+        </button>
+        <button id="shuffle-btn" type="button" class="btn-pastel btn-compact memory-only">
+          Mezclar de nuevo
+        </button>
+        <button id="load-online-btn" type="button" class="btn-pastel-outline btn-compact">
+          🌐 Nuevas en línea
+        </button>
+      </div>
+    </section>
+
+    <div id="custom-deck-bar" class="custom-deck-bar" hidden>
+      <label class="custom-deck-bar-label" for="active-custom-deck-select">Mazo activo:</label>
+      <select id="active-custom-deck-select" class="custom-deck-bar-select"></select>
+      <button id="manage-decks-inline-btn" type="button" class="btn-pastel-outline btn-compact">
+        Editar / Importar
+      </button>
+    </div>
+
+    <div id="feedback-banner" class="feedback-banner" aria-live="polite" hidden></div>
+
+    <main>
+      <div id="deck-empty-state" class="custom-empty-state" hidden>
+        <div id="empty-icon" class="empty-chess" aria-hidden="true">🐾</div>
+        <h2 id="empty-title">Mazo vacío</h2>
+        <p id="empty-message"></p>
+        <button id="empty-action-btn" type="button" class="btn-pastel" hidden></button>
+      </div>
+
+      <!-- MODO 1: GrammatikMemory -->
+      <div id="memory-mode-view">
+        <section aria-label="Tablero de tarjetas">
+          <div id="board" class="card-grid" role="list"></div>
+        </section>
+
+        <section id="outcome-banner" class="outcome-banner" hidden aria-live="polite">
+          <div class="outcome-inner">
+            <div>
+              <h2 id="outcome-title"></h2>
+              <p id="outcome-summary"></p>
+            </div>
+            <div class="outcome-actions">
+              <button id="outcome-retry-btn" type="button" class="btn-pastel-outline">
+                Reintentar nivel
+              </button>
+              <button id="outcome-next-btn" type="button" class="btn-pastel" hidden>
+                Siguiente nivel →
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="notes-history" class="notes-history" hidden aria-label="Expresiones descubiertas">
+          <h3 class="history-title">Expresiones descubiertas en esta partida</h3>
+          <div id="history-list" class="history-list"></div>
+        </section>
+      </div>
+<div id="hangman-mode-view" hidden>
+  <section class="tetris-hud">
+    <div class="stat-pill">
+      <span class="stat-label">Vidas</span>
+      <span id="hm-lives" class="stat-value">6</span>
+    </div>
+    <div class="stat-pill">
+      <span class="stat-label">Nivel</span>
+      <span id="hm-level" class="stat-value">A1</span>
+    </div>
+    <div class="stat-pill">
+  <span class="stat-label">🔥 Racha</span>
+  <span id="hm-streak" class="stat-value">0</span>
+</div>
+    <div class="tetris-actions">
+        <button type="button" class="btn-pastel btn-compact" onclick="startHangmanGame()">
+          ↻ Nueva palabra
+        </button>
+        <button type="button" id="hm-speak-btn" class="btn-pastel btn-compact">
+          🔊 Escuchar
+        </button>
+        <button type="button" id="hm-hint-btn" class="btn-pastel btn-compact">
+          💡 Pista (10 🪙)
+        </button>
+      </div>
+    </section>
+
+    <div id="hm-stage" class="hm-stage"></div>
+    <span id="hm-cat" class="hm-cat-mood">
+  <img id="hangman-cat-img" class="rupert-avatar" src="assets/rupert/rupert-idle.png" alt="Rupert" />
+</span>
+<div class="hm-level-bar-wrap" title="Progreso hacia el siguiente nivel">
+  <div id="hm-level-bar" class="hm-level-bar-fill"></div>
+</div>
+
+    <p id="hm-clue" class="hm-clue">Cargando pista...</p>
+    <p id="hm-tag" class="hm-tag"></p>
+    <div id="hm-word" class="hm-word" aria-label="Palabra secreta"></div>
+    <div id="hm-message" class="hm-message"></div>
+    <div id="hm-keyboard" class="hm-keyboard" aria-label="Teclado alemán"></div>
+  </div>
+</div>
+
+      <!-- MODO 2: Tetris de palabras -->
+      <div id="tetris-mode-view" hidden>
+        <section class="tetris-hud" aria-label="Estado de Tetris de palabras">
+          <div class="tetris-stats">
+            <div class="stat-pill">
+              <span class="stat-label">Puntos</span>
+              <span id="tetris-score" class="stat-value">0</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-label">Parejas</span>
+              <span id="tetris-matches" class="stat-value">0</span>
+            </div>
+            <div class="stat-pill">
+              <span class="stat-label">Velocidad</span>
+              <span id="tetris-speed" class="stat-value">1x</span>
+            </div>
+          </div>
+
+          <div class="tetris-actions">
+            <button id="tetris-pause-btn" type="button" class="btn-pastel-outline btn-compact">
+              ⏸ Pausar
+            </button>
+            <button id="tetris-restart-btn" type="button" class="btn-pastel btn-compact">
+        ↻ Reiniciar
+      </button>
+      <button id="btn-tetris-music" type="button" class="btn-pastel-outline btn-compact" onclick="toggleTetrisMusic()">🎵 Música: OFF</button>
+          </div>
+        </section>
+
+        <div id="tetris-next-bar" class="tetris-next-bar" aria-live="polite">
+          <span class="tetris-next-label">Siguiente ficha:</span>
+          <span id="tetris-next-preview" class="tetris-next-preview">—</span>
+        </div>
+
+        <section class="tetris-board-wrap" aria-label="Tablero de 4 columnas de Tetris de palabras">
+          <div id="tetris-board" class="tetris-board" role="grid" aria-label="Tablero Tetris 4 columnas"></div>
+        </section>
+
+        <div class="tetris-controls" aria-label="Controles táctiles de Tetris">
+          <button id="tetris-left-btn" type="button" class="btn-pastel-outline tetris-ctrl-btn" aria-label="Mover ficha a la izquierda">
+            ◀ Izq
+          </button>
+          <button id="tetris-down-btn" type="button" class="btn-pastel tetris-ctrl-btn" aria-label="Bajar ficha más rápido">
+            ▼ Bajar
+          </button>
+          <button id="tetris-right-btn" type="button" class="btn-pastel-outline tetris-ctrl-btn" aria-label="Mover ficha a la derecha">
+            Der ▶
+          </button>
+        </div>
+
+        <section id="tetris-outcome" class="outcome-banner is-defeat" hidden aria-live="polite">
+          <div class="outcome-inner">
+            <div>
+              <h2>Columna llena · Fin del Tetris</h2>
+              <p id="tetris-outcome-summary"></p>
+            </div>
+            <div class="outcome-actions">
+              <button id="tetris-retry-btn" type="button" class="btn-pastel">
+                Reintentar
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span id="progress-status" class="footer-status"></span>
+      <button id="dev-unlock-btn" type="button" class="btn-footer-link" hidden>
+        [Dev] Desbloquear niveles
+      </button>
+    </footer>
+  </div>
+
+  <!-- Panel flotante de explicación (no empuja el tablero) -->
+  <section id="explanation-panel" class="explanation-panel explanation-panel--floating" aria-live="polite" hidden>
+    <div class="explanation-header">
+      <div class="explanation-badges">
+        <span id="exp-status-badge" class="badge-matched">Par encontrado</span>
+        <span id="exp-grammar-tag" class="badge-grammar"></span>
+      </div>
+      <div class="explanation-controls">
+        <button id="exp-speak-btn" type="button" class="btn-audio-inline" aria-label="Escuchar pronunciación en alemán" hidden>
+          Escuchar (de-DE)
+        </button>
+        <button id="exp-close-btn" type="button" class="btn-close-inline" aria-label="Cerrar explicación y continuar">
+          Continuar ✕
+        </button>
+      </div>
+    </div>
+    <h2 id="exp-title" class="exp-german"></h2>
+    <p id="exp-clue" class="exp-clue"></p>
+    <p id="exp-detail" class="exp-detail"></p>
+    <div id="exp-links-row" class="exp-links-row" hidden>
+      <a id="exp-reverso-link" class="reverso-link" href="https://context.reverso.net/traduccion/aleman-espanol/" target="_blank" rel="noopener noreferrer">
+        🔍 Ver en contexto
+      </a>
+    </div>
+  </section>
+
+  <!-- Modal: Confirmación de reinicio / borrado -->
+  <div id="confirm-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" hidden>
+    <div class="modal-card modal-card--sm">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Confirmación</span>
+          <h2 id="confirm-modal-title">¿Confirmar acción?</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="confirm-cancel-x" aria-label="Cancelar">✕</button>
+      </div>
+      <p id="confirm-modal-text" class="confirm-text"></p>
+      <div class="form-actions">
+        <button id="confirm-stay-btn" type="button" class="btn-pastel">Cancelar</button>
+        <button id="confirm-leave-btn" type="button" class="btn-pastel-outline">Sí, continuar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Ajustes de Voz (de-DE) -->
+  <div id="voice-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="voice-modal-title" hidden>
+    <div class="modal-card modal-card--sm">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Ajustes de Audio</span>
+          <h2 id="voice-modal-title">Voz alemana (de-DE)</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="voice-modal" aria-label="Cerrar ajustes de voz">✕</button>
+      </div>
+
+      <div class="custom-form">
+        <label class="form-field">
+          <span>Voz disponible</span>
+          <select id="voice-select"></select>
+        </label>
+
+        <p id="voice-status-note" class="voice-note"></p>
+
+        <div class="form-actions">
+          <button id="test-voice-btn" type="button" class="btn-pastel">
+            🔊 Probar voz
+          </button>
+          <button type="button" class="btn-pastel-outline" data-close-modal="voice-modal">
+            Listo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Cuaderno de Repaso -->
+  <div id="review-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="review-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="review-mode-eyebrow" class="eyebrow">Estudiar antes</span>
+          <h2 id="review-modal-title">Flashcards del nivel</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="review-modal" aria-label="Cerrar repaso">✕</button>
+      </div>
+      <p id="review-mode-note" class="review-mode-note" hidden></p>
+      <div id="review-list" class="review-list"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Mis Mazos Personalizados -->
+  <div id="custom-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="custom-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Mazos Propios · Catsito Games</span>
+          <h2 id="custom-modal-title">Gestionar Mazos y Tarjetas</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="custom-modal" aria-label="Cerrar gestor de mazos">✕</button>
+      </div>
+
+      <section class="deck-manager-bar" aria-label="Seleccionar o administrar mazo">
+        <div class="deck-manager-row">
+          <label class="form-field deck-select-field">
+            <span>Mazo seleccionado</span>
+            <select id="modal-deck-select"></select>
+          </label>
+          <div class="deck-manager-actions">
+            <button id="new-deck-btn" type="button" class="btn-pastel-outline btn-compact">+ Nuevo</button>
+            <button id="rename-deck-btn" type="button" class="btn-pastel-outline btn-compact">✏️ Renombrar</button>
+            <button id="delete-deck-btn" type="button" class="btn-danger-outline btn-compact">🗑️ Borrar</button>
+          </div>
+        </div>
+
+        <div id="deck-inline-editor" class="deck-inline-editor" hidden>
+          <input id="deck-name-input" type="text" maxlength="32" placeholder="Nombre del mazo (ej. Verbos con Dativ)" />
+          <select id="deck-emoji-input" aria-label="Símbolo del mazo">
+            <option value="🐾">🐾</option>
+            <option value="📖">📖</option>
+            <option value="💬">💬</option>
+            <option value="⏱">⏱</option>
+            <option value="🧭">🧭</option>
+            <option value="♥">♥</option>
+            <option value="★">★</option>
+            <option value="🚂">🚂</option>
+            <option value="🔑">🔑</option>
+            <option value="💡">💡</option>
+          </select>
+          <button id="deck-inline-save-btn" type="button" class="btn-pastel btn-compact">Guardar</button>
+          <button id="deck-inline-cancel-btn" type="button" class="btn-pastel-outline btn-compact">Cancelar</button>
+        </div>
+      </section>
+
+      <div class="modal-tabs" role="tablist" aria-label="Opciones de mazos personalizados">
+        <button type="button" class="modal-tab is-active" data-custom-tab="cards" role="tab" aria-selected="true">Tarjetas</button>
+        <button type="button" class="modal-tab" data-custom-tab="import" role="tab" aria-selected="false">Pegar lista rápida</button>
+        <button type="button" class="modal-tab" data-custom-tab="export" role="tab" aria-selected="false">Exportar mazo</button>
+      </div>
+
+      <!-- Tab 1: Tarjetas (Crear / Editar / Listar) -->
+      <div id="tab-panel-cards" class="tab-panel">
+        <form id="custom-card-form" class="custom-form">
+          <input id="editing-card-id" type="hidden" value="" />
+          <label class="form-field">
+            <span>Frase en alemán *</span>
+            <input id="input-de" type="text" required maxlength="100" placeholder="Ej. Ich gebe dem Mann das Buch." />
+          </label>
+
+          <label class="form-field">
+            <span>Pista en español *</span>
+            <input id="input-es" type="text" required maxlength="160" placeholder="Ej. Le doy el libro al hombre." />
+          </label>
+
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>Regla gramatical (opcional)</span>
+              <input id="input-grammar" type="text" maxlength="44" placeholder="Ej. Dativ: dem Mann" />
+            </label>
+
+            <label class="form-field">
+              <span>Símbolo</span>
+              <select id="input-emoji">
+                <option value="🐾">🐾 Huella</option>
+                <option value="📖">📖 Libro</option>
+                <option value="💬">💬 Diálogo</option>
+                <option value="⏱">⏱ Tiempo</option>
+                <option value="🧭">🧭 Dirección</option>
+                <option value="♥">♥ Emoción</option>
+                <option value="★">★ Destacado</option>
+                <option value="🚂">🚂 Viaje</option>
+                <option value="🔑">🔑 Clave</option>
+                <option value="💡">💡 Idea</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span>Explicación breve (opcional)</span>
+            <textarea id="input-explanation" rows="2" maxlength="260" placeholder="Ej. geben pide Dativ para la persona que recibe."></textarea>
+          </label>
+
+          <label class="form-field">
+            <span>Audio MP3 opcional (URL)</span>
+            <input id="input-audio-url" type="url" maxlength="300" placeholder="https://... (si falla o está vacío usa voz de-DE)" />
+          </label>
+
+          <div class="form-actions">
+            <button id="save-card-submit-btn" type="submit" class="btn-pastel">Guardar tarjeta</button>
+            <button id="cancel-edit-card-btn" type="button" class="btn-pastel-outline" hidden>Cancelar edición</button>
+            <button id="play-custom-deck-btn" type="button" class="btn-pastel-outline">Jugar este mazo</button>
+          </div>
+        </form>
+
+        <div class="custom-saved-section">
+          <h3>Tarjetas en este mazo (<span id="saved-custom-count">0</span>)</h3>
+          <div id="custom-saved-list" class="custom-saved-list"></div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Pegar lista rápida -->
+      <div id="tab-panel-import" class="tab-panel" hidden>
+        <div class="custom-form">
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>Destino de importación</span>
+              <select id="import-target-mode">
+                <option value="current">Mazo seleccionado</option>
+                <option value="new">Crear un mazo nuevo</option>
+              </select>
+            </label>
+
+            <label id="import-new-deck-wrap" class="form-field" hidden>
+              <span>Nombre del mazo nuevo *</span>
+              <input id="import-new-deck-name" type="text" maxlength="32" placeholder="Ej. Dativ diario" />
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span>Lista (Frase en alemán | Pista en español | Regla | Explicación)</span>
+            <textarea id="import-textarea" rows="6" placeholder="Ich gebe dem Mann das Buch. | Le doy el libro al hombre. | Dativ: dem Mann | geben pide Dativ para la persona que recibe.&#10;Wir sitzen am Fenster. | Estamos sentados junto al cristal. | Wo? am = an dem |"></textarea>
+          </label>
+
+          <div id="import-summary" class="import-summary" hidden></div>
+
+          <div class="form-actions">
+            <button id="run-import-btn" type="button" class="btn-pastel">Importar lista rápida</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Exportar mazo -->
+      <div id="tab-panel-export" class="tab-panel" hidden>
+        <div class="custom-form">
+          <label class="form-field">
+            <span>Respaldo del mazo actual (formato compatible para volver a importar)</span>
+            <textarea id="export-textarea" rows="7" readonly></textarea>
+          </label>
+          <div id="export-feedback" class="voice-note" hidden></div>
+          <div class="form-actions">
+            <button id="copy-export-btn" type="button" class="btn-pastel">📋 Copiar</button>
+            <button id="download-export-btn" type="button" class="btn-pastel-outline">⬇️ Descargar .txt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<script src="app.js?v=8"></script>
+</body>
+</html>

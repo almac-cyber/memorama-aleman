@@ -1,0 +1,990 @@
+{
+  "levels": {
+    "A1": {
+      "id": "A1",
+      "name": "A1 · Fundamentos",
+      "subtitle": "A1 (6 pares aleatorios de 18): Artículos, Nominativ/Akkusativ, verbos básicos y saludos · 12 vidas.",
+      "studySummary": "En A1 domina el género (der, die, das), el cambio masculino en Akkusativ (der → den, ein → einen) y el orden sujeto + verbo en 2.ª posición.",
+      "initialLives": 12,
+      "timeLimit": null,
+      "pairs": [
+        {
+          "id": "a1-01",
+          "emoji": "🔑",
+          "de": "Der Schlüssel liegt auf dem Tisch",
+          "grammarTag": "Maskulin · Nominativ",
+          "esClue": "Objeto metálico masculino que abre cerraduras, ubicado encima de un mueble.",
+          "ruleHint": "El sujeto de la frase usa artículo masculino en Nominativ (der).",
+          "explanation": "«Schlüssel» es masculino («der Schlüssel»). Como sujeto de «liegt», conserva «der»."
+        },
+        {
+          "id": "a1-25",
+          "emoji": "🛒",
+          "de": "Ich kaufe im Supermarkt ein",
+          "grammarTag": "Trennbares Verb · einkaufen",
+          "esClue": "Hacer la compra de alimentos en una tienda grande.",
+          "ruleHint": "Los verbos separables dividen su prefijo: el prefijo «ein» va siempre al final de la frase.",
+          "explanation": "«Einkaufen» se separa en presente: «Ich kaufe ... ein». Si hay un modal, va junto al final."
+        },
+        {
+          "id": "a1-26",
+          "emoji": "🍰",
+          "de": "Nimm doch ein Stück Kuchen!",
+          "grammarTag": "Imperativ · du (e→i)",
+          "esClue": "Invitación cercana a alguien para que pruebe un trozo de postre.",
+          "ruleHint": "En el Imperativ de «du» se quita el pronombre y los verbos e→i mantienen el cambio (nimm).",
+          "explanation": "«Nehmen» pasa a «nimm» en imperativo informal. La partícula «doch» lo hace sonar más amable."
+        },
+        {
+          "id": "a1-27",
+          "emoji": "🌍",
+          "de": "Woher kommen Sie?",
+          "grammarTag": "W-Frage · Origen",
+          "esClue": "Pregunta formal para saber el país o ciudad de origen de alguien.",
+          "ruleHint": "En las W-Fragen la palabra con «W» va en Posición 1 y el verbo siempre en Posición 2.",
+          "explanation": "«Woher» pregunta por el origen (aus...), «Wo» por ubicación fija y «Wohin» por dirección."
+        },
+        {
+          "id": "a1-28",
+          "emoji": "🙅",
+          "de": "Doch, ich komme heute!",
+          "grammarTag": "Ja/Nein-Frage · Doch",
+          "esClue": "Respuesta afirmativa para contradecir una pregunta hecha en negativo.",
+          "ruleHint": "Cuando una pregunta tiene «nicht» o «kein», se responde «Doch» para decir que sí.",
+          "explanation": "A «Kommst du nicht?» se responde «Doch, ich komme!» (en lugar de «Ja»)."
+        },
+        {
+          "id": "a1-29",
+          "emoji": "🍕",
+          "de": "Heute esse ich Pizza",
+          "grammarTag": "Satzbau · Verb auf Position 2",
+          "esClue": "Frase que empieza indicando el momento del día antes de la comida.",
+          "ruleHint": "Si el tiempo (Heute) ocupa la Posición 1, el sujeto (ich) pasa detrás del verbo.",
+          "explanation": "Regla de oro en alemán: el verbo conjugado («esse») nunca se mueve de la Posición 2."
+        },
+        {
+          "id": "a1-30",
+          "emoji": "🧳",
+          "de": "Ist das Ihr Koffer?",
+          "grammarTag": "Possessivartikel · Sie",
+          "esClue": "Pregunta cortés para saber si una maleta pertenece a un desconocido.",
+          "ruleHint": "El posesivo de cortesía («Sie») siempre se escribe con mayúscula inicial: Ihr / Ihre.",
+          "explanation": "«Der Koffer» es masculino en Nominativ, por eso el posesivo no lleva -e: «Ihr Koffer»."
+        },
+        {
+          "id": "a1-31",
+          "emoji": "🚗",
+          "de": "Welches Auto? Dieses Auto!",
+          "grammarTag": "Interrogativ · Demonstrativ",
+          "esClue": "Preguntar por un coche en concreto y señalar uno específico.",
+          "ruleHint": "«Welch-» y «dies-» toman la terminación del artículo definido (das → -es).",
+          "explanation": "Como «Auto» es neutro («das Auto»), tanto la pregunta como la respuesta terminan en -es."
+        },
+        {
+          "id": "a1-32",
+          "emoji": "❤️",
+          "de": "Nur mit dir, nie ohne dich",
+          "grammarTag": "Pronomen · Dativ & Akkusativ",
+          "esClue": "Expresión cariñosa que usa dos pronombres distintos según la preposición.",
+          "ruleHint": "«Mit» rige siempre Dativ (dir) y «ohne» rige siempre Akkusativ (dich).",
+          "explanation": "Con «du»: Nominativ «du», Akkusativ «dich» (ohne dich), Dativ «dir» (mit dir)."
+        },
+        {
+          "id": "a1-02",
+          "emoji": "🔍",
+          "de": "Ich suche den Schlüssel",
+          "grammarTag": "Maskulin · Akkusativ",
+          "esClue": "Alguien intenta encontrar ese mismo objeto masculino para poder abrir la puerta.",
+          "ruleHint": "Tras el verbo «suchen» (objeto directo), el masculino cambia de «der» a «den».",
+          "explanation": "«Suchen» exige Akkusativ: solo el género masculino cambia («der» → «den»)."
+        },
+        {
+          "id": "a1-03",
+          "emoji": "🚪",
+          "de": "Die Tür bleibt geschlossen",
+          "grammarTag": "Feminin · Nominativ",
+          "esClue": "Acceso femenino a una habitación que continúa sin abrirse.",
+          "ruleHint": "Sustantivo femenino singular en Nominativ (die).",
+          "explanation": "«Tür» es femenino («die Tür»). Mantiene «die» en Nominativ y Akkusativ."
+        },
+        {
+          "id": "a1-04",
+          "emoji": "📖",
+          "de": "Das Buch hat viele Seiten",
+          "grammarTag": "Neutrum · Nominativ",
+          "esClue": "Objeto neutro de lectura que destaca por su gran cantidad de hojas.",
+          "ruleHint": "Sustantivo neutro singular como sujeto (das).",
+          "explanation": "«Buch» es neutro («das Buch»). Como sujeto de «hat», va en Nominativ."
+        },
+        {
+          "id": "a1-05",
+          "emoji": "☕",
+          "de": "Ich trinke gern einen Kaffee",
+          "grammarTag": "Maskulin · Akkusativ",
+          "esClue": "Alguien disfruta tomando una bebida caliente oscura por placer.",
+          "ruleHint": "«Trinken» pide Akkusativ; el artículo indefinido masculino cambia a «einen».",
+          "explanation": "«Der Kaffee» es masculino y objeto directo de «trinken», por eso usa «einen»."
+        },
+        {
+          "id": "a1-06",
+          "emoji": "🥖",
+          "de": "Wir kaufen frisches Brot",
+          "grammarTag": "Neutrum · Akkusativ",
+          "esClue": "Adquirir un alimento básico recién horneado en la panadería.",
+          "ruleHint": "Sustantivo neutro sin artículo en Akkusativ: el adjetivo añade «-es».",
+          "explanation": "«Das Brot» es neutro. Sin artículo, el adjetivo toma la marca neutra «-es» («frisches»)."
+        },
+        {
+          "id": "a1-07",
+          "emoji": "🚌",
+          "de": "Der Bus kommt um acht Uhr",
+          "grammarTag": "Präp. um · Hora",
+          "esClue": "Transporte urbano que llega puntual a una hora exacta de la mañana.",
+          "ruleHint": "Para horas exactas en punto se usa la preposición «um».",
+          "explanation": "En alemán, las horas exactas siempre se introducen con «um» («um acht Uhr»)."
+        },
+        {
+          "id": "a1-08",
+          "emoji": "🏠",
+          "de": "Am Wochenende bleibe ich zu Hause",
+          "grammarTag": "Locución · zu Hause",
+          "esClue": "Decidir pasar los días libres descansando dentro del propio hogar.",
+          "ruleHint": "«En casa» (reposo) se expresa con la forma fija «zu Hause».",
+          "explanation": "«Am» (= an dem) se usa con días/fin de semana, y «zu Hause» indica estar en casa."
+        },
+        {
+          "id": "a1-09",
+          "emoji": "💧",
+          "de": "Kann ich bitte ein Glas Wasser haben?",
+          "grammarTag": "Modal · können",
+          "esClue": "Petición cortés para calmar la sed con una bebida transparente.",
+          "ruleHint": "Con verbo modal («kann»), el infinitivo («haben») va al final.",
+          "explanation": "«Kann ... haben?» coloca el verbo modal en 1.ª posición (pregunta) y el infinitivo al final."
+        },
+        {
+          "id": "a1-10",
+          "emoji": "🚆",
+          "de": "Ich fahre mit dem Zug",
+          "grammarTag": "Dativ · Präp. mit",
+          "esClue": "Elegir el ferrocarril como medio de transporte para desplazarse.",
+          "ruleHint": "La preposición «mit» rige siempre Dativo («der Zug» → «dem Zug»).",
+          "explanation": "Para medios de transporte se usa «mit» + Dativo: «der Zug» pasa a «dem Zug»."
+        },
+        {
+          "id": "a1-11",
+          "emoji": "🌤️",
+          "de": "Heute scheint die Sonne",
+          "grammarTag": "Inversión · Pos. 1",
+          "esClue": "Jornada luminosa y despejada en la que brilla el astro rey.",
+          "ruleHint": "Si un adverbio («Heute») abre la frase, el verbo conjugado sigue en 2.ª posición.",
+          "explanation": "«Heute» ocupa la Posición 1; por regla V2, «scheint» va en 2.ª y «die Sonne» en 3.ª."
+        },
+        {
+          "id": "a1-12",
+          "emoji": "🛍️",
+          "de": "Was kostet diese Jacke?",
+          "grammarTag": "W-Frage · Demo.",
+          "esClue": "Consultar el precio de una prenda de abrigo señalándola de cerca.",
+          "ruleHint": "Pregunta con «Was» + femenino singular («diese»).",
+          "explanation": "«Die Jacke» es femenino, por lo que el demostrativo es «diese» («esta chaqueta»)."
+        },
+        {
+          "id": "a1-13",
+          "emoji": "🍎",
+          "de": "Ich möchte zwei Äpfel, bitte",
+          "grammarTag": "Plural · Umlaut",
+          "esClue": "Pedir amablemente un par de frutas redondas y crujientes en la tienda.",
+          "ruleHint": "El plural de «der Apfel» añade Umlaut («die Äpfel»).",
+          "explanation": "«Ich möchte» expresa un deseo cortés («quisiera») y «Apfel» cambia a «Äpfel» en plural."
+        },
+        {
+          "id": "a1-14",
+          "emoji": "📞",
+          "de": "Ich rufe dich morgen an",
+          "grammarTag": "Verbo separable · anrufen",
+          "esClue": "Prometer contactar por teléfono al día siguiente.",
+          "ruleHint": "En verbos separables («anrufen»), el prefijo «an» salta al final.",
+          "explanation": "«Anrufen» se separa en presente («rufe ... an») y rige Akkusativ («dich»)."
+        },
+        {
+          "id": "a1-15",
+          "emoji": "🥗",
+          "de": "Wir essen abends zusammen",
+          "grammarTag": "Adverbio · abends",
+          "esClue": "Compartir la última comida del día en compañía.",
+          "ruleHint": "Los adverbios en «-s» («abends») indican hábito repetido («por las tardes/noches»).",
+          "explanation": "«Abends» equivale a «habitualmente por la noche», en minúscula y sin artículo."
+        },
+        {
+          "id": "a1-16",
+          "emoji": "🌧️",
+          "de": "Es regnet schon wieder",
+          "grammarTag": "Impersonal · es",
+          "esClue": "Quejarse con resignación porque vuelven a caer gotas del cielo.",
+          "ruleHint": "Los fenómenos meteorológicos usan el sujeto impersonal «es».",
+          "explanation": "«Es regnet» es impersonal y «schon wieder» añade el matiz de «otra vez»."
+        },
+        {
+          "id": "a1-17",
+          "emoji": "✏️",
+          "de": "Hast du einen Stift für mich?",
+          "grammarTag": "Präp. für · Akkusativ",
+          "esClue": "Pedir prestado un utensilio de escritura que otra persona tenga a mano.",
+          "ruleHint": "La preposición «für» exige siempre Akkusativ («mich»).",
+          "explanation": "«Der Stift» va en Akkusativ («einen Stift») y «für» también rige Akkusativ («für mich»)."
+        },
+        {
+          "id": "a1-18",
+          "emoji": "👋",
+          "de": "Bis bald und mach's gut!",
+          "grammarTag": "Modismo · Despedida",
+          "esClue": "Despedida cálida y cercana deseando que todo marche bien hasta el próximo encuentro.",
+          "ruleHint": "Expresión coloquial fija para despedirse con afecto.",
+          "explanation": "«Bis bald» («hasta pronto») y «mach's gut» («cuídate / que te vaya bien») son muy habituales."
+        },
+        {
+          "id": "a1-19",
+          "emoji": "🛏️",
+          "de": "Er isst und schläft viel",
+          "grammarTag": "Vokalwechsel · e→i / a→ä",
+          "esClue": "Alguien toma alimento y descansa muchas horas seguidas.",
+          "ruleHint": "En presente, «essen» y «schlafen» cambian la vocal con du/er/sie/es.",
+          "explanation": "«Er isst» (de «essen») y «er schläft» (de «schlafen») cambian la vocal en 3.ª persona."
+        },
+        {
+          "id": "a1-20",
+          "emoji": "📖",
+          "de": "Ich lege das Buch auf den Tisch",
+          "grammarTag": "Wohin? · Akkusativ",
+          "esClue": "Colocar un objeto de lectura en posición horizontal encima de un mueble.",
+          "ruleHint": "Con «auf» + movimiento hacia un lugar (Wohin?) se usa Akkusativ: den Tisch.",
+          "explanation": "«Legen» indica acción/dirección (Wohin?), por eso «der Tisch» cambia a «den Tisch»."
+        },
+        {
+          "id": "a1-21",
+          "emoji": "🎬",
+          "de": "Heute Abend gehen wir ins Kino",
+          "grammarTag": "Wohin? · Contracción ins",
+          "esClue": "Plan nocturno para desplazarse a una sala donde proyectan películas.",
+          "ruleHint": "«in + das» se contrae en «ins» cuando hay dirección hacia un sitio neutro.",
+          "explanation": "«Gehen» indica desplazamiento (Wohin?) hacia «das Kino» → «ins Kino»."
+        },
+        {
+          "id": "a1-22",
+          "emoji": "⛰️",
+          "de": "Wir fahren in die Berge",
+          "grammarTag": "Wohin? · Akkusativ Plural",
+          "esClue": "Viajar en grupo hacia una zona natural con cumbres altas.",
+          "ruleHint": "Con dirección (Wohin?) en plural, la preposición «in» usa «die».",
+          "explanation": "«Die Berge» en Akkusativ plural mantiene «die» (no lleva -n final como en Dativ)."
+        },
+        {
+          "id": "a1-23",
+          "emoji": "🩺",
+          "de": "Der Kinderarzt hilft dem Kind",
+          "grammarTag": "Verbo con Dativ · helfen",
+          "esClue": "Un médico especialista en niños le presta apoyo a un pequeño.",
+          "ruleHint": "El verbo «helfen» siempre rige Dativ: das Kind → dem Kind.",
+          "explanation": "«Helfen» es un verbo con Dativ obligatorio. El neutro «das» cambia a «dem»."
+        },
+        {
+          "id": "a1-24",
+          "emoji": "🚴",
+          "de": "Das Auto ist schneller als das Rad",
+          "grammarTag": "Komparativ · als",
+          "esClue": "Comparación de velocidad entre un vehículo de motor y una bicicleta.",
+          "ruleHint": "Para comparar dos cosas distintas en grado mayor se usa adjetivo + -er + als.",
+          "explanation": "«Schnell» → «schneller als» (más rápido que). En igualdades se usa «so ... wie»."
+        }
+      ]
+    },
+    "A2": {
+      "id": "A2",
+      "name": "A2 · Cotidiano",
+      "subtitle": "A2 (6 pares aleatorios de 18): Dativ, Wo?/Wohin?, contracciones, Perfekt y conectores Pos. 0 · 10 vidas · 90s.",
+      "studySummary": "En A2 se distinguen Wo? (Dativ: im, am) y Wohin? (Akkusativ: ins, ans, aufs), verbos en Perfekt y conectores Posición 0 (denn, aber, oder, und).",
+      "initialLives": 10,
+      "timeLimit": 90,
+      "pairs": [
+        {
+          "id": "a2-01",
+          "emoji": "🎒",
+          "de": "Das Heft liegt im Rucksack",
+          "grammarTag": "Wo? · Dativ (im)",
+          "esClue": "Ubicación en reposo: el cuaderno ya se encuentra guardado dentro de la bolsa escolar.",
+          "ruleHint": "«Wo?» (reposo) con «in + dem» se contrae en «im».",
+          "explanation": "«Liegen» marca posición fija («Wo?»). «In + dem» (der Rucksack) forma «im»."
+        },
+        {
+          "id": "a2-02",
+          "emoji": "🗄️",
+          "de": "Ich lege das Heft ins Regal",
+          "grammarTag": "Wohin? · Akkusativ (ins)",
+          "esClue": "Movimiento con destino: colocar el cuaderno hacia el interior de una estantería.",
+          "ruleHint": "«Wohin?» (movimiento) con «in + das» se contrae en «ins».",
+          "explanation": "«Legen» indica desplazamiento («Wohin?»). «In + das» (das Regal) pasa a «ins»."
+        },
+        {
+          "id": "a2-03",
+          "emoji": "🪟",
+          "de": "Wir sitzen am Fenster",
+          "grammarTag": "Wo? · Dativ (am)",
+          "esClue": "Estar acomodados en reposo justo al lado del cristal mirando afuera.",
+          "ruleHint": "«Wo?» junto a un punto vertical usa «an + dem» = «am».",
+          "explanation": "«Sitzen» expresa reposo («Wo?»). «An + dem» (das Fenster) se contrae en «am»."
+        },
+        {
+          "id": "a2-04",
+          "emoji": "🪑",
+          "de": "Sie setzt sich ans Fenster",
+          "grammarTag": "Wohin? · Akkusativ (ans)",
+          "esClue": "Desplazarse para tomar asiento junto al cristal de la habitación.",
+          "ruleHint": "«Wohin?» con movimiento hacia un borde usa «an + das» = «ans».",
+          "explanation": "«Sich setzen» indica dirección («Wohin?»). «An + das» se contrae en «ans»."
+        },
+        {
+          "id": "a2-05",
+          "emoji": "🛋️",
+          "de": "Die Katze springt aufs Sofa",
+          "grammarTag": "Wohin? · Akkusativ (aufs)",
+          "esClue": "Salto ágil de un animal doméstico hacia la superficie blanda del sillón.",
+          "ruleHint": "«Wohin?» sobre un objeto neutro usa «auf + das» = «aufs».",
+          "explanation": "«Springen» implica movimiento («Wohin?»). «Auf + das» (das Sofa) forma «aufs»."
+        },
+        {
+          "id": "a2-06",
+          "emoji": "🥐",
+          "de": "Beim Frühstück geht er zum Bahnhof",
+          "grammarTag": "Dativ · beim / zum",
+          "esClue": "Mientras toma la primera comida del día ya planea salir hacia la estación.",
+          "ruleHint": "«Bei» y «zu» rigen siempre Dativo: «beim» (bei+dem) y «zum» (zu+dem).",
+          "explanation": "Ambas preposiciones exigen Dativo: «das Frühstück» → «beim», «der Bahnhof» → «zum»."
+        },
+        {
+          "id": "a2-07",
+          "emoji": "🎁",
+          "de": "Ich schenke meiner Freundin Blumen",
+          "grammarTag": "Dativ · Objeto indirecto",
+          "esClue": "Dar un detalle floral a alguien cercano (persona que recibe en Dativo).",
+          "ruleHint": "Con «schenken», la persona destinataria va en Dativo («meiner Freundin»).",
+          "explanation": "«Die Freundin» (femenino) toma «-er» en Dativo («meiner Freundin»)."
+        },
+        {
+          "id": "a2-08",
+          "emoji": "🚲",
+          "de": "Gestern bin ich mit dem Rad gefahren",
+          "grammarTag": "Perfekt · sein",
+          "esClue": "Contar en pasado que el día anterior te desplazaste pedaleando sobre dos ruedas.",
+          "ruleHint": "Los verbos de desplazamiento («fahren») forman el Perfekt con «sein».",
+          "explanation": "«Fahren» indica cambio de lugar, por eso usa «bin ... gefahren» en lugar de «habe»."
+        },
+        {
+          "id": "a2-09",
+          "emoji": "🧠",
+          "de": "Ich lerne Deutsch, denn es hilft mir",
+          "grammarTag": "Posición 0 · denn",
+          "esClue": "Explicar el motivo de estudiar un idioma por su utilidad práctica.",
+          "ruleHint": "«Denn» ocupa la Posición 0: no cambia el orden de sujeto y verbo.",
+          "explanation": "Tras «denn», «es» sigue en Posición 1 y «hilft» en Posición 2. Además «helfen» rige Dativo («mir»)."
+        },
+        {
+          "id": "a2-10",
+          "emoji": "⛰️",
+          "de": "Der Weg ist lang, aber wir schaffen das",
+          "grammarTag": "Posición 0 · aber",
+          "esClue": "Contrastar la dificultad de un trayecto con la confianza de lograrlo.",
+          "ruleHint": "«Aber» («pero») va en Posición 0 sin alterar el orden sujeto + verbo.",
+          "explanation": "«Aber» introduce contraste en Posición 0; «schaffen» significa «lograr / conseguir»."
+        },
+        {
+          "id": "a2-11",
+          "emoji": "🤒",
+          "de": "Mir tut heute der Kopf weh",
+          "grammarTag": "Dativ · wehtun",
+          "esClue": "Sentir una molestia física localizada en la parte superior del cuerpo.",
+          "ruleHint": "Con «wehtun», la persona afectada va en Dativo («mir»).",
+          "explanation": "«Der Kopf» es el sujeto (Nominativ) y «mir» (Dativ) indica quién siente el dolor."
+        },
+        {
+          "id": "a2-12",
+          "emoji": "🎟️",
+          "de": "Seit einem Jahr wohne ich hier",
+          "grammarTag": "Dativ · Präp. seit",
+          "esClue": "Indicar que llevas doce meses viviendo en el mismo lugar hasta hoy.",
+          "ruleHint": "«Seit» rige siempre Dativo («das Jahr» → «einem Jahr»).",
+          "explanation": "Para acciones que empezaron en el pasado y siguen en el presente se usa «seit» + Dativo en presente."
+        },
+        {
+          "id": "a2-13",
+          "emoji": "🍵",
+          "de": "Dieser Tee ist so warm wie zuvor",
+          "grammarTag": "Comparación · so ... wie",
+          "esClue": "Comprobar que una infusión conserva exactamente la misma temperatura que antes.",
+          "ruleHint": "La igualdad se expresa con «so + adjetivo base + wie».",
+          "explanation": "Para comparar en igualdad se utiliza «so ... wie» sin añadir «-er» al adjetivo."
+        },
+        {
+          "id": "a2-14",
+          "emoji": "🚄",
+          "de": "Züge sind schneller als Busse",
+          "grammarTag": "Comparativo · als",
+          "esClue": "Comparar dos medios terrestres destacando la mayor velocidad de uno.",
+          "ruleHint": "Las diferencias usan comparativo en «-er» seguido de «als».",
+          "explanation": "El comparativo de superioridad siempre enlaza el segundo término con «als»."
+        },
+        {
+          "id": "a2-15",
+          "emoji": "📅",
+          "de": "Am Montag habe ich einen Termin",
+          "grammarTag": "Präp. an · Días",
+          "esClue": "Tener una cita o compromiso fijado al comienzo de la semana laboral.",
+          "ruleHint": "Los días de la semana usan «am» (= an + dem) en Dativo.",
+          "explanation": "Con días y partes del día se usa «am»; «einen Termin» va en Akkusativ masculino."
+        },
+        {
+          "id": "a2-16",
+          "emoji": "🧥",
+          "de": "Zieh dir bitte den Mantel an",
+          "grammarTag": "Separable · Dativ reflex.",
+          "esClue": "Recordar a alguien que se ponga una prenda de abrigo antes de salir.",
+          "ruleHint": "«Sich etwas anziehen» lleva la persona en Dativo («dir») cuando hay objeto.",
+          "explanation": "Al haber objeto directo («den Mantel» en Akkusativ), el pronombre reflexivo pasa a Dativo («dir»)."
+        },
+        {
+          "id": "a2-17",
+          "emoji": "💬",
+          "de": "Wir haben uns lange unterhalten",
+          "grammarTag": "Perfekt · sich unterhalten",
+          "esClue": "Haber mantenido una charla amena y extensa con otra persona.",
+          "ruleHint": "«Unterhalten» es inseparable (sin «ge-») y forma el Perfekt con «haben».",
+          "explanation": "Los verbos con prefijo inseparable «unter-» no añaden «ge-» en participio («unterhalten»)."
+        },
+        {
+          "id": "a2-18",
+          "emoji": "🍀",
+          "de": "Viel Glück bei der Prüfung!",
+          "grammarTag": "Dativ · Präp. bei",
+          "esClue": "Desear éxito justo antes de enfrentarse a una evaluación importante.",
+          "ruleHint": "«Bei» rige Dativo («die Prüfung» → «der Prüfung»).",
+          "explanation": "«Die Prüfung» (femenino) cambia a «der Prüfung» tras la preposición «bei»."
+        }
+      ]
+    },
+    "B1": {
+      "id": "B1",
+      "name": "B1 · Consolidación",
+      "subtitle": "B1 (6 pares aleatorios de 18): Subordinadas weil/dass/wenn/obwohl, conectores Pos. 1 y partículas · 10 vidas · 95s.",
+      "studySummary": "En B1 el verbo conjugado va al final tras weil/dass/wenn/obwohl, Posición 1 (deshalb, trotzdem, sonst) invierte sujeto y verbo, y las partículas modales matizan el tono.",
+      "initialLives": 10,
+      "timeLimit": 95,
+      "pairs": [
+        {
+          "id": "b1-01",
+          "emoji": "🌧️",
+          "de": "Ich bleibe zu Hause, weil es stark regnet",
+          "grammarTag": "Subordinada · weil",
+          "esClue": "Justificar quedarse bajo techo debido a una intensa lluvia exterior.",
+          "ruleHint": "«Weil» envía el verbo conjugado («regnet») al final de la oración.",
+          "explanation": "A diferencia de «denn» (Pos. 0), «weil» es subordinante y manda el verbo conjugado al cierre."
+        },
+        {
+          "id": "b1-02",
+          "emoji": "🧭",
+          "de": "Ich glaube, dass dieser Plan gut ist",
+          "grammarTag": "Subordinada · dass",
+          "esClue": "Expresar una opinión favorable sobre lo acertado de una estrategia.",
+          "ruleHint": "«Dass» («que») introduce una completiva con «ist» en última posición.",
+          "explanation": "Tras «dass», el verbo conjugado («ist») se desplaza al final de la frase."
+        },
+        {
+          "id": "b1-03",
+          "emoji": "⏳",
+          "de": "Wenn ich Zeit habe, lese ich weiter",
+          "grammarTag": "Subordinada · wenn (inicio)",
+          "esClue": "Condición cotidiana: aprovechar cualquier rato libre para retomar una lectura.",
+          "ruleHint": "Cuando «wenn» abre la frase, la principal arranca justo después con el verbo («lese»).",
+          "explanation": "«Wenn ich Zeit habe» ocupa la Posición 1 completa, por eso la principal empieza por «lese ich»."
+        },
+        {
+          "id": "b1-04",
+          "emoji": "🏡",
+          "de": "Es ist spät, deshalb gehe ich jetzt",
+          "grammarTag": "Posición 1 · deshalb",
+          "esClue": "Consecuencia lógica de mirar el reloj: toca marcharse en este instante.",
+          "ruleHint": "«Deshalb» ocupa la Posición 1 y exige inversión («gehe ich»).",
+          "explanation": "Los conectores de Posición 1 como «deshalb» («por eso») atraen al verbo conjugado al puesto 2."
+        },
+        {
+          "id": "b1-05",
+          "emoji": "⏱",
+          "de": "Wir üben oft, sonst vergessen wir viel",
+          "grammarTag": "Posición 1 · sonst",
+          "esClue": "Advertir qué ocurriría sin práctica constante: perder lo aprendido.",
+          "ruleHint": "«Sonst» («de lo contrario») va en Posición 1 con inversión verbal.",
+          "explanation": "Tras «sonst» (Pos. 1), el verbo conjugado («vergessen») va antes del sujeto («wir»)."
+        },
+        {
+          "id": "b1-06",
+          "emoji": "🥾",
+          "de": "Obwohl ich müde bin, gehe ich spazieren",
+          "grammarTag": "Concesiva · obwohl",
+          "esClue": "Salir a caminar a pesar de sentir cansancio acumulado.",
+          "ruleHint": "«Obwohl» («aunque») envía «bin» al final de su cláusula y la principal invierte.",
+          "explanation": "«Obwohl» es subordinante concesiva; al iniciar la frase, la principal empieza con el verbo («gehe»)."
+        },
+        {
+          "id": "b1-07",
+          "emoji": "💪",
+          "de": "Es regnet; trotzdem fahren wir los",
+          "grammarTag": "Posición 1 · trotzdem",
+          "esClue": "Decidir ponerse en marcha sin dejar que el mal tiempo lo impida.",
+          "ruleHint": "«Trotzdem» («sin embargo / aun así») ocupa la Posición 1 e invierte el verbo.",
+          "explanation": "«Trotzdem» funciona en Posición 1: verbo conjugado («fahren») en 2.ª posición antes de «wir»."
+        },
+        {
+          "id": "b1-08",
+          "emoji": "🌬️",
+          "de": "Ein kalter Wind weht heute",
+          "grammarTag": "Adjektiv · ein + Mask.",
+          "esClue": "Corriente de aire gélida que se siente en la calle durante el día.",
+          "ruleHint": "Tras «ein» en Nominativ masculino, el adjetivo toma la marca «-er».",
+          "explanation": "Como «ein» no indica género masculino, el adjetivo asume «-er» («ein kalter Wind»)."
+        },
+        {
+          "id": "b1-09",
+          "emoji": "🔥",
+          "de": "Mit frischem Mut beginnen wir neu",
+          "grammarTag": "Adjektiv · Dativ sin art.",
+          "esClue": "Comenzar de cero con valentía y energía renovada.",
+          "ruleHint": "Tras «mit» (Dativo) sin artículo, el adjetivo masculino lleva «-em».",
+          "explanation": "«Der Mut» es masculino. En Dativo sin artículo, el adjetivo refleja el caso con «-em»."
+        },
+        {
+          "id": "b1-10",
+          "emoji": "🌙",
+          "de": "Am Abend lerne ich am besten",
+          "grammarTag": "Superlativo · am ...-sten",
+          "esClue": "Señalar el momento del día en que la concentración rinde al máximo.",
+          "ruleHint": "Superlativo adverbial irregular de «gut»: «am besten».",
+          "explanation": "«Am besten» funciona como adverbio para expresar el grado máximo de eficacia."
+        },
+        {
+          "id": "b1-11",
+          "emoji": "❓",
+          "de": "Wo wohnst du denn jetzt?",
+          "grammarTag": "Partícula · denn",
+          "esClue": "Pregunta cercana y amistosa interesándose por la dirección actual de alguien.",
+          "ruleHint": "En preguntas, la partícula «denn» suaviza el tono con curiosidad amable.",
+          "explanation": "Aquí «denn» no significa «porque», sino que hace la pregunta más natural y cálida."
+        },
+        {
+          "id": "b1-12",
+          "emoji": "💬",
+          "de": "Das weißt du doch schon lange!",
+          "grammarTag": "Partícula · doch",
+          "esClue": "Recordar a alguien un dato obvio que ya conocía desde hace tiempo.",
+          "ruleHint": "«Doch» en enunciativas apela a un conocimiento compartido.",
+          "explanation": "La partícula «doch» enfatiza que el interlocutor ya sabe o debería recordar lo dicho."
+        },
+        {
+          "id": "b1-13",
+          "emoji": "✨",
+          "de": "Das ist ja eine tolle Überraschung!",
+          "grammarTag": "Partícula · ja",
+          "esClue": "Reacción espontánea de asombro alegre ante algo inesperado.",
+          "ruleHint": "«Ja» átono en medio de la frase expresa sorpresa inmediata.",
+          "explanation": "Como partícula modal, «ja» transmite sorpresa o constatación alegre («¡vaya sorpresa!»)."
+        },
+        {
+          "id": "b1-14",
+          "emoji": "⭐",
+          "de": "Du spielst aber wirklich sehr gut!",
+          "grammarTag": "Partícula · aber",
+          "esClue": "Elogio sorprendido al ver que alguien domina una habilidad mejor de lo esperado.",
+          "ruleHint": "«Aber» dentro de una exclamación expresa admiración.",
+          "explanation": "Usado como partícula modal, «aber» resalta asombro positivo («¡qué bien juegas!»)."
+        },
+        {
+          "id": "b1-15",
+          "emoji": "💼",
+          "de": "Was machst du eigentlich beruflich?",
+          "grammarTag": "Partícula · eigentlich",
+          "esClue": "Cambio amable de tema para preguntar casualmente por el oficio de alguien.",
+          "ruleHint": "«Eigentlich» suaviza preguntas directas («por cierto / en realidad»).",
+          "explanation": "«Eigentlich» resta brusquedad a la pregunta y la vuelve conversacional."
+        },
+        {
+          "id": "b1-16",
+          "emoji": "👀",
+          "de": "Schau mal kurz hierher!",
+          "grammarTag": "Partícula · mal",
+          "esClue": "Petición breve y relajada para pedir un segundo de atención.",
+          "ruleHint": "«Mal» suaviza los imperativos para que suenen ligeros y cordiales.",
+          "explanation": "«Mal» (de «einmal») hace que una orden suene como una petición amable."
+        },
+        {
+          "id": "b1-17",
+          "emoji": "🤝",
+          "de": "Ich freue mich auf den Urlaub",
+          "grammarTag": "Verbo + Präp. auf",
+          "esClue": "Sentir ilusión anticipada por unos días de descanso que aún están por llegar.",
+          "ruleHint": "«Sich freuen auf» (+ Akkusativ) se usa para algo futuro.",
+          "explanation": "Con «auf» + Akkusativ («den Urlaub») indica ilusión por algo futuro; con «über» sería algo presente/pasado."
+        },
+        {
+          "id": "b1-18",
+          "emoji": "🛫",
+          "de": "Um Deutsch zu sprechen, muss man üben",
+          "grammarTag": "Final · um ... zu",
+          "esClue": "Indicar la finalidad práctica que exige constancia para dominar un idioma.",
+          "ruleHint": "La construcción «um + ... + zu + Infinitiv» expresa propósito («para...»).",
+          "explanation": "«Um ... zu» se usa cuando el sujeto de ambas partes coincide («para hablar alemán...»)."
+        }
+      ]
+    },
+    "B2": {
+      "id": "B2",
+      "name": "B2 · Precisión",
+      "subtitle": "B2 (6 pares aleatorios de 18): Genitiv, Konjunktiv II, Pasiva, conectores dobles y modismos · 10 vidas · 100s.",
+      "studySummary": "En B2 destacan preposiciones de Genitivo (trotz, wegen, während), Konjunktiv II (hätte, wäre, würde), pasiva (wird gemacht) y conectores dobles (sowohl ... als auch, je ... desto).",
+      "initialLives": 10,
+      "timeLimit": 100,
+      "pairs": [
+        {
+          "id": "b2-01",
+          "emoji": "⛈️",
+          "de": "Trotz des starken Regens gingen wir aus",
+          "grammarTag": "Genitiv · trotz",
+          "esClue": "Salir de casa igualmente sin dejarse frenar por el mal tiempo.",
+          "ruleHint": "La preposición «trotz» rige Genitivo («der Regen» → «des starken Regens»).",
+          "explanation": "Con «trotz», el masculino añade «-(e)s» al sustantivo y «-en» al adjetivo tras «des»."
+        },
+        {
+          "id": "b2-02",
+          "emoji": "🚧",
+          "de": "Wegen der Baustelle gibt es Stau",
+          "grammarTag": "Genitiv · wegen",
+          "esClue": "Atasco de tráfico provocado por obras en la calzada.",
+          "ruleHint": "«Wegen» («a causa de») rige Genitivo femenino («die Baustelle» → «der Baustelle»).",
+          "explanation": "El femenino singular en Genitivo usa el artículo «der» sin cambiar el sustantivo."
+        },
+        {
+          "id": "b2-03",
+          "emoji": "🕰️",
+          "de": "Während des Gesprächs blieb er ruhig",
+          "grammarTag": "Genitiv · während",
+          "esClue": "Mantener la serenidad a lo largo de toda una charla.",
+          "ruleHint": "«Während» rige Genitivo («das Gespräch» → «des Gesprächs»).",
+          "explanation": "Como preposición temporal, «während» exige Genitivo («durante la conversación»)."
+        },
+        {
+          "id": "b2-04",
+          "emoji": "💭",
+          "de": "Wenn ich mehr Zeit hätte, würde ich reisen",
+          "grammarTag": "Konjunktiv II · Irreal",
+          "esClue": "Desear poder viajar por el mundo en caso de disponer de más horas libres.",
+          "ruleHint": "Hipótesis irreal presente: «hätte» en la subordinada y «würde + infinitivo» en la principal.",
+          "explanation": "El Konjunktiv II expresa situaciones hipotéticas o deseos irreales en el presente."
+        },
+        {
+          "id": "b2-05",
+          "emoji": "🏥",
+          "de": "Das Projekt wird bis Freitag fertiggestellt",
+          "grammarTag": "Passiv Präsens",
+          "esClue": "Trabajo en equipo cuya entrega quedará concluida antes del fin de semana.",
+          "ruleHint": "La pasiva de proceso se forma con «werden» conjugado + Partizip II al final.",
+          "explanation": "«Wird ... fertiggestellt» destaca la acción que se realiza sin mencionar quién la ejecuta."
+        },
+        {
+          "id": "b2-06",
+          "emoji": "⚖️",
+          "de": "Je mehr man übt, desto sicherer wird man",
+          "grammarTag": "Doble conector · je ... desto",
+          "esClue": "Relación proporcional: aumentar la práctica genera mayor confianza al hablar.",
+          "ruleHint": "«Je + comparativo» manda el verbo al final; «desto + comparativo» trae el verbo justo después.",
+          "explanation": "«Je ... desto» («cuanto más..., tanto más...») combina orden subordinado en la 1.ª parte y verbo inmediato en la 2.ª."
+        },
+        {
+          "id": "b2-07",
+          "emoji": "📚",
+          "de": "Er spricht sowohl Deutsch als auch Spanisch",
+          "grammarTag": "Doble conector · sowohl",
+          "esClue": "Dominar dos lenguas por igual sin excluir ninguna de ellas.",
+          "ruleHint": "«Sowohl ... als auch» equivale a «tanto ... como».",
+          "explanation": "Une dos elementos paralelos con valor inclusivo («habla tanto alemán como español»)."
+        },
+        {
+          "id": "b2-08",
+          "emoji": "🚫",
+          "de": "Sie trinkt weder Kaffee noch schwarzen Tee",
+          "grammarTag": "Doble negación · weder ... noch",
+          "esClue": "Rechazar dos bebidas estimulantes por igual.",
+          "ruleHint": "«Weder ... noch» («ni ... ni») ya es negativo y no lleva «nicht/kein».",
+          "explanation": "Excluye ambas opciones a la vez; «schwarzen Tee» mantiene «-en» en Akkusativ masculino."
+        },
+        {
+          "id": "b2-09",
+          "emoji": "🎯",
+          "de": "Es kommt darauf an, wie man reagiert",
+          "grammarTag": "Präpositionaladverb · darauf",
+          "esClue": "Señalar que el resultado depende directamente de la actitud ante un problema.",
+          "ruleHint": "«Es kommt darauf an» («depende de») anticipa una subordinada con «darauf».",
+          "explanation": "«Ankommen auf» se combina con «darauf» cuando introduce una oración subordinada («wie...»)."
+        },
+        {
+          "id": "b2-10",
+          "emoji": "🧩",
+          "de": "Anstatt zu warten, sollten wir handeln",
+          "grammarTag": "Infinitivsatz · anstatt ... zu",
+          "esClue": "Proponer pasar a la acción en lugar de quedarse de brazos cruzados.",
+          "ruleHint": "«Anstatt + ... + zu + Infinitiv» significa «en lugar de hacer algo».",
+          "explanation": "Expresa una alternativa preferible sin repetir el sujeto («en vez de esperar...»)."
+        },
+        {
+          "id": "b2-11",
+          "emoji": "🕵️",
+          "de": "Wir nehmen das Problem unter die Lupe",
+          "grammarTag": "Modismo · Akkusativ",
+          "esClue": "Analizar un asunto con extremo cuidado y atención al mínimo detalle.",
+          "ruleHint": "Modismo con «unter + die Lupe» (Akkusativ femenino).",
+          "explanation": "«Etwas unter die Lupe nehmen» significa «examinar algo con lupa / minuciosamente»."
+        },
+        {
+          "id": "b2-12",
+          "emoji": "💧",
+          "de": "Das ist nur ein Tropfen auf den heißen Stein",
+          "grammarTag": "Modismo · Akkusativ",
+          "esClue": "Medida tan pequeña que apenas alivia una necesidad enorme.",
+          "ruleHint": "Modismo figurado con «auf + den heißen Stein» (Akkusativ masculino).",
+          "explanation": "Equivale a «un grano de arena en el desierto / una gota en el mar»: ayuda insuficiente."
+        },
+        {
+          "id": "b2-13",
+          "emoji": "🔨",
+          "de": "Du hast den Nagel auf den Kopf getroffen",
+          "grammarTag": "Modismo · Perfekt",
+          "esClue": "Acertar de lleno con el diagnóstico exacto de una situación.",
+          "ruleHint": "Expresión idiomática con «treffen» («hit the nail on the head»).",
+          "explanation": "Significa literalmente «dar en el clavo»: acertar exactamente con la clave del asunto."
+        },
+        {
+          "id": "b2-14",
+          "emoji": "🤫",
+          "de": "Er hat die Katze aus dem Sack gelassen",
+          "grammarTag": "Modismo · Dativ",
+          "esClue": "Revelar sin querer o por fin un secreto que estaba bien guardado.",
+          "ruleHint": "«Aus» rige Dativo («der Sack» → «dem Sack»).",
+          "explanation": "Equivale a «destapar el pastel / revelar el secreto»."
+        },
+        {
+          "id": "b2-15",
+          "emoji": "📋",
+          "de": "Eine Entscheidung treffen",
+          "grammarTag": "Nomen-Verb · Akkusativ",
+          "esClue": "Elegir finalmente un camino tras valorar varias opciones.",
+          "ruleHint": "Colocación fija B2: en alemán las decisiones no se «hacen», se «encuentran/tocan» («treffen»).",
+          "explanation": "Combinación verbo-nominal clave en B2: «eine Entscheidung treffen» («tomar una decisión»)."
+        },
+        {
+          "id": "b2-16",
+          "emoji": "🗣️",
+          "de": "Einen wichtigen Beitrag leisten",
+          "grammarTag": "Nomen-Verb · Akkusativ",
+          "esClue": "Aportar algo valioso que ayuda a que un proyecto común avance.",
+          "ruleHint": "Colocación fija con «leisten» + Akkusativ («einen Beitrag»).",
+          "explanation": "«Einen Beitrag leisten» es la colocación formal estándar para «hacer una contribución»."
+        },
+        {
+          "id": "b2-17",
+          "emoji": "🔄",
+          "de": "Im Vergleich zum letzten Jahr läuft es besser",
+          "grammarTag": "Dativ · im / zum",
+          "esClue": "Notar una mejora clara al contrastar la situación actual con la del año previo.",
+          "ruleHint": "«Im Vergleich zu + Dativ» («der Vergleich» → «im», «das Jahr» → «zum»).",
+          "explanation": "«Im» (= in dem) y «zum» (= zu dem) rigen Dativo; «letzten» lleva terminación débil «-en»."
+        },
+        {
+          "id": "b2-18",
+          "emoji": "🌿",
+          "de": "Sich an die neuen Regeln gewöhnen",
+          "grammarTag": "Verbo + an (Akk.)",
+          "esClue": "Adaptarse poco a poco a normas distintas hasta que resulten naturales.",
+          "ruleHint": "«Sich gewöhnen an» rige siempre Akkusativ («die neuen Regeln» en plural).",
+          "explanation": "Tras «die» en plural, el adjetivo añade «-en» («die neuen Regeln»)."
+        }
+      ]
+    },
+    "C1": {
+      "id": "C1",
+      "name": "C1 · Maestría",
+      "subtitle": "C1 (6 pares aleatorios de 18): Nominalización, Participios, Genitivo formal y modismos cultos · 10 vidas · 105s.",
+      "studySummary": "En C1 predominan la nominalización (beim, zum, durch das), atributos participiales (Partizip I/II declinados), discurso indirecto (Konjunktiv I) y locuciones formales.",
+      "initialLives": 10,
+      "timeLimit": 105,
+      "pairs": [
+        {
+          "id": "c1-01",
+          "emoji": "🏛️",
+          "de": "Angesichts der aktuellen Lage handeln wir sofort",
+          "grammarTag": "Genitiv · angesichts",
+          "esClue": "Tomar medidas inmediatas teniendo en cuenta la gravedad del escenario presente.",
+          "ruleHint": "La preposición formal «angesichts» («en vista de») rige Genitivo.",
+          "explanation": "«Angesichts» + Genitivo femenino («der aktuellen Lage») es muy propio del registro periodístico y académico."
+        },
+        {
+          "id": "c1-02",
+          "emoji": "📘",
+          "de": "Im Hinblick auf die Zukunft lohnt sich Geduld",
+          "grammarTag": "Locución · im Hinblick auf",
+          "esClue": "Pensar a largo plazo asumiendo que esperar con calma dará frutos.",
+          "ruleHint": "«Im Hinblick auf» («de cara a / con miras a») rige Akkusativ.",
+          "explanation": "Locución preposicional culta equivalente a «con vistas a» («die Zukunft» en Akkusativ)."
+        },
+        {
+          "id": "c1-03",
+          "emoji": "✍️",
+          "de": "Der gestern eingereichte Antrag wurde genehmigt",
+          "grammarTag": "Partizip II como atributo",
+          "esClue": "Documento formal entregado el día anterior que finalmente recibió luz verde.",
+          "ruleHint": "El participio pasado «eingereicht» precede al sustantivo y se declina («-e» tras «der»).",
+          "explanation": "En C1 se condensan oraciones de relativo en atributos participiales antepuestos al sustantivo."
+        },
+        {
+          "id": "c1-04",
+          "emoji": "📈",
+          "de": "Die ständig wachsende Nachfrage übersteigt das Angebot",
+          "grammarTag": "Partizip I como atributo",
+          "esClue": "Interés del público en aumento continuo que supera lo disponible.",
+          "ruleHint": "El Partizip I («wachsend» = que crece) indica acción activa simultánea.",
+          "explanation": "«Wachsend» + «-e» tras «die» equivale a «die Nachfrage, die ständig wächst»."
+        },
+        {
+          "id": "c1-05",
+          "emoji": "🗣️",
+          "de": "Die Zeugin erklärte, sie habe nichts gesehen",
+          "grammarTag": "Konjunktiv I · Indirecto",
+          "esClue": "Reproducir con neutralidad la declaración de alguien que afirma no haber presenciado nada.",
+          "ruleHint": "El estilo indirecto formal usa Konjunktiv I («sie habe») sin «dass».",
+          "explanation": "En prensa y actas, «sie habe» marca distancia objetiva respecto a lo citado."
+        },
+        {
+          "id": "c1-06",
+          "emoji": "⚖️",
+          "de": "Infolge eines Missverständnisses kam es zur Verzögerung",
+          "grammarTag": "Genitiv · infolge",
+          "esClue": "Retraso producido como consecuencia directa de una confusión entre partes.",
+          "ruleHint": "«Infolge» («a raíz de / a consecuencia de») rige Genitivo («eines Missverständnisses»).",
+          "explanation": "«Das Missverständnis» duplica la «s» y añade «-es» en Genitivo singular."
+        },
+        {
+          "id": "c1-07",
+          "emoji": "💡",
+          "de": "Bei genauerem Hinsehen erkennt man den Unterschied",
+          "grammarTag": "Nominalización · bei + Dativ",
+          "esClue": "Solo prestando atención detenida se percibe un matiz que antes pasaba inadvertido.",
+          "ruleHint": "Infinitivo sustantivado neutro («das Hinsehen») en Dativo sin artículo: «-em».",
+          "explanation": "«Bei» rige Dativo; sin artículo delante de «Hinsehen» (neutro), el adjetivo toma «-em» («genauerem»)."
+        },
+        {
+          "id": "c1-08",
+          "emoji": "🔥",
+          "de": "Trotz wachsender Spannung bewahrte sie Ruhe",
+          "grammarTag": "Genitiv · sin artículo",
+          "esClue": "Conservar el autocontrol aunque el nerviosismo aumente en el ambiente.",
+          "ruleHint": "«Trotz» + Genitivo femenino sin artículo marca «-er» en el adjetivo («wachsender»).",
+          "explanation": "Al no llevar artículo, el sustantivo femenino «Spannung» refleja el Genitivo con «-er»."
+        },
+        {
+          "id": "c1-09",
+          "emoji": "🧭",
+          "de": "Es liegt auf der Hand, dass hier etwas fehlt",
+          "grammarTag": "Modismo · Dativ",
+          "esClue": "Resultar tan evidente que nadie necesita explicaciones para notarlo.",
+          "ruleHint": "Modismo con «auf + der Hand» (Dativo femenino estático).",
+          "explanation": "«Auf der Hand liegen» significa «ser obvio / saltar a la vista»."
+        },
+        {
+          "id": "c1-10",
+          "emoji": "🪢",
+          "de": "Auf keinen Fall darf man vorschnell urteilen",
+          "grammarTag": "Inversión · Enfasis",
+          "esClue": "Rechazar de plano sacar conclusiones precipitadas sin pruebas suficientes.",
+          "ruleHint": "Iniciar con «Auf keinen Fall» enfatiza la prohibición e invierte el modal («darf man»).",
+          "explanation": "«Auf keinen Fall» («bajo ningún concepto») ocupa la Posición 1 y exige verbo en 2.ª."
+        },
+        {
+          "id": "c1-11",
+          "emoji": "🛡️",
+          "de": "Er war nicht imstande, den Fehler zuzugeben",
+          "grammarTag": "Locución · imstande sein",
+          "esClue": "No reunir la entereza necesaria para reconocer una equivocación propia.",
+          "ruleHint": "«Imstande sein» («ser capaz de») suele acompañarse de «zu + Infinitiv».",
+          "explanation": "«Zuzugeben» inserta «zu» entre el prefijo separable «zu-» y el verbo «geben»."
+        },
+        {
+          "id": "c1-12",
+          "emoji": "🎭",
+          "de": "Sich keine Blöße geben wollen",
+          "grammarTag": "Modismo · Dativ + Akk.",
+          "esClue": "Evitar a toda costa mostrar puntos débiles o cometer un desliz ante otros.",
+          "ruleHint": "Modismo reflexivo con «sich» (Dativ) + «keine Blöße» (Akkusativ).",
+          "explanation": "Expresión idiomática culta que significa «no dejar flancos descubiertos / no quedar en evidencia»."
+        },
+        {
+          "id": "c1-13",
+          "emoji": "🌊",
+          "de": "Mit dem Strom schwimmen statt zu widersprechen",
+          "grammarTag": "Modismo · statt ... zu",
+          "esClue": "Dejarse llevar por la opinión mayoritaria para evitar llevar la contraria.",
+          "ruleHint": "«Mit dem Strom schwimmen» («ir con la corriente») + «statt zu».",
+          "explanation": "Combina una metáfora muy usada con la construcción infinitiva de contraste «statt zu»."
+        },
+        {
+          "id": "c1-14",
+          "emoji": "🏁",
+          "de": "Letztlich kommt es auf die Umsetzung an",
+          "grammarTag": "Verbo · ankommen auf",
+          "esClue": "Lo decisivo al final no es la teoría, sino llevar las ideas a la práctica.",
+          "ruleHint": "«Es kommt auf + Akkusativ + an» significa «lo que importa es...».",
+          "explanation": "«Letztlich» («en última instancia») en Pos. 1 atrae «kommt» y «an» cierra la frase."
+        },
+        {
+          "id": "c1-15",
+          "emoji": "🔭",
+          "de": "Abgesehen von kleinen Mängeln überzeugt das Werk",
+          "grammarTag": "Locución · abgesehen von",
+          "esClue": "Valoración global positiva dejando al margen unos pocos defectos menores.",
+          "ruleHint": "«Abgesehen von» («aparte de / dejando a un lado») rige Dativo plural («Mängeln»).",
+          "explanation": "El plural «die Mängel» añade «-n» en Dativo plural («kleinen Mängeln»)."
+        },
+        {
+          "id": "c1-16",
+          "emoji": "🧩",
+          "de": "Je nach Kontext verschiebt sich die Bedeutung",
+          "grammarTag": "Locución · je nach",
+          "esClue": "Matiz lingüístico cuyo sentido cambia según la situación en que se use.",
+          "ruleHint": "«Je nach» («según / dependiendo de») va sin artículo en Posición 1.",
+          "explanation": "«Je nach Kontext» ocupa la Posición 1 y provoca la inversión «verschiebt sich die Bedeutung»."
+        },
+        {
+          "id": "c1-17",
+          "emoji": "🕊️",
+          "de": "Mit unerschütterlicher Gelassenheit reagieren",
+          "grammarTag": "Dativ · Vocabulario C1",
+          "esClue": "Responder ante una crisis con serenidad absoluta imposible de alterar.",
+          "ruleHint": "«Mit» + Dativo femenino sin artículo da «-er» en el adjetivo («unerschütterlicher»).",
+          "explanation": "«Gelassenheit» («serenidad / templanza») es femenino y va sin artículo, marcando «-er»."
+        },
+        {
+          "id": "c1-18",
+          "emoji": "🧱",
+          "de": "Etwas in Kauf nehmen müssen",
+          "grammarTag": "Modismo · Akkusativ",
+          "esClue": "Aceptar a regañadientes un inconveniente inevitable para lograr un objetivo.",
+          "ruleHint": "Modismo fijo C1 («in Kauf nehmen» = asumir/aceptar como mal menor).",
+          "explanation": "Se usa cuando se asume una desventaja o riesgo inevitable («tener que aceptar algo»)."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#13111c"/>
+  <defs>
+    <clipPath id="planet-clip">
+      <circle cx="256" cy="256" r="126"/>
+    </clipPath>
+  </defs>
+  <!-- Back ring half -->
+  <ellipse cx="256" cy="256" rx="204" ry="52" transform="rotate(-18 256 256)" fill="none" stroke="#c4b5fd" stroke-width="10" stroke-opacity="0.55"/>
+  <!-- White Jupiter Sphere -->
+  <circle cx="256" cy="256" r="126" fill="#ffffff"/>
+  <!-- Subtle horizontal bands -->
+  <g clip-path="url(#planet-clip)">
+    <rect x="120" y="182" width="272" height="16" fill="#c4b5fd" fill-opacity="0.32"/>
+    <rect x="120" y="218" width="272" height="22" fill="#c4b5fd" fill-opacity="0.22"/>
+    <rect x="120" y="264" width="272" height="18" fill="#c4b5fd" fill-opacity="0.30"/>
+    <rect x="120" y="302" width="272" height="14" fill="#c4b5fd" fill-opacity="0.20"/>
+    <ellipse cx="298" cy="292" rx="22" ry="13" fill="#c4b5fd" fill-opacity="0.45"/>
+  </g>
+  <!-- Front ring arc -->
+  <path d="M 60 318 A 204 52 -18 0 0 452 194" fill="none" stroke="#c4b5fd" stroke-width="11" stroke-linecap="round"/>
+</svg>
